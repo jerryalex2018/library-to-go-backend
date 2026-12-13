@@ -1,0 +1,15 @@
+# Secrets
+.env
+
+# Dependencies
+node_modules/
+
+# Local database exports
+library_db_backup.sql
+library_db_snapshot.txt
+
+# Logs and system files
+logs/
+*.log
+.DS_Store
+Thumbs.db
